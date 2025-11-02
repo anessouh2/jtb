@@ -1,0 +1,289 @@
+.nav{
+    display: flex;
+    width: 100vw;
+    align-items: center;
+    height: 15%;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.logo{
+    height: 60%;
+    width: 10%;
+    align-items: center;
+}
+.logoo{
+    object-fit: contain;
+}
+.links{
+    background-color: rgb(246, 81, 13,0.8);
+    height: 60%;
+    width: 60%;
+    border-radius: 79px;
+    display: flex;
+    align-items: center;
+   justify-content: center;
+    padding: 0 20px;
+    
+}
+.links ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap:20px;
+    color:white;
+    font-family: 'Outfit';
+    font-size: larger;
+    font-weight: 300;
+    letter-spacing: 1px;
+    width: 100%;
+
+}
+.links ul li{
+    position: relative;
+    align-self: center;
+    list-style: none;
+    cursor: pointer;
+    height: 35%;
+    display: flex;
+    align-items: center;
+    padding: 6px 12px;
+    transition: transform 240ms cubic-bezier(.2,.8,.2,1), color 200ms ease, opacity 200ms ease;
+    color: rgba(255,255,255,0.95);
+}
+
+.links ul li::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    transform: translateX(-50%) scaleX(0);
+    transform-origin: center;
+    width: 60%;
+    height: 3px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 3px;
+    opacity: 0;
+    transition: transform 220ms cubic-bezier(.2,.8,.2,1), opacity 220ms;
+}
+
+.links ul li:hover,
+.links ul li:focus,
+.links ul li:focus-visible{
+    transform: translateY(-3px);
+    color: #fff;
+}
+.links ul li:hover::after,
+.links ul li:focus::after,
+.links ul li:focus-visible::after{
+    transform: translateX(-50%) scaleX(1);
+    opacity: 1;
+}
+
+.links ul li:active{
+    transform: translateY(0) scale(0.98);
+    transition: transform 120ms cubic-bezier(.2,.8,.2,1);
+}
+
+.hamburger {
+    display: none;
+}
+
+.backdrop {
+    display: none;
+
+}
+
+@media (max-width: 1000px) {
+    .nav {
+        padding: 0 15px;
+        margin-top: 0;
+        height: auto;
+        min-height: 60px;
+        position: relative;
+        background-color: #F6510D;
+        justify-content: space-between;
+        align-items: center;
+        width: 98%;
+    }
+
+    .logo {
+        width: auto;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        min-width: auto;
+    }
+
+    .logoo {
+        height: 100%;
+        width: auto;
+    }
+
+    .hamburger {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+        width: 36px;
+        height: 30px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        z-index: 1001;
+        padding: 4px;
+        margin-right: 12px;
+    }
+
+    .hamburger span {
+        display: block;
+        width: 100%;
+        height: 3px;
+        background-color: white;
+        border-radius: 3px;
+        transition: transform 0.3s ease, opacity 0.2s ease;
+    }
+
+    .hamburger.open span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+    .hamburger.open span:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.open span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+    
+    .links.open ul {
+        flex-direction: column !important;
+        justify-content: flex-start;
+        width: 100%;
+        padding: 24px 20px;
+    }
+
+    .links.open ul li {
+        width: calc(100% - 40px);
+        margin: 0 auto;
+        padding: 2px 16px;
+        height: 30px;
+        height: 15px;
+        justify-content: center;
+        align-items: center;
+        border-radius: 8px;
+        background: rgba(255,255,255,0.06);
+        transition: background-color 160ms ease, transform 140ms cubic-bezier(.2,.8,.2,1);
+        font-size: 0.85rem;
+        line-height: 1;
+        display: flex;
+    }
+
+    .links.open ul li:hover,
+    .links.open ul li:focus,
+    .links.open ul li:focus-visible {
+        background: rgba(255,255,255,0.12);
+        transform: translateY(-2px);
+        color: #fff;
+    }
+
+    .hamburger span {
+        width: 100%;
+        height: 3px;
+        background-color: white;
+        border-radius: 3px;
+        transition: all 0.3s ease;
+    }
+
+    .backdrop {
+        display: block;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 999;
+        opacity: 0;
+        
+        animation: fadeIn 0.3s ease forwards;
+    }
+
+    @keyframes fadeIn {
+        to {
+            opacity: 1;
+        }
+    }
+
+    .links {
+        display: none;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        max-width: 300px;
+        height: 100vh;
+        background-color: rgb(246, 81, 13);
+        border-radius: 0;
+        transition: right 0.3s ease;
+        z-index: 1000;
+    }
+
+    .links.open {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding-top: 80px;
+        right: 0;
+    }
+
+    .links ul {
+        flex-direction: column;
+        width: 100%;
+        padding: 0;
+        gap: 30px;
+    }
+
+    .links ul li {
+        width: 80%;
+        padding: 15px;
+        font-size: 1.1rem;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        min-height: 55px;
+        padding: 0 12px;
+    }
+
+    .logo {
+        height: 45px;
+    }
+
+    .hamburger {
+        width: 25px;
+        height: 25px;
+    }
+
+    .links {
+        width: 80%;
+    }
+
+    .links ul li {
+        font-size: 0.9rem;
+        padding: 5px 12px;
+        min-height: 30px;
+    }
+
+    .links.open ul {
+        gap: 8px !important;
+    }
+
+    .links.open ul li {
+        padding: 1px 12px;
+        height: 28px;
+        min-height: 25px;
+        max-height: 30px;
+        font-size: 0.8rem;
+        line-height: 1;
+    }
+}

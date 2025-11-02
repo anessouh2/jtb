@@ -1,0 +1,154 @@
+.faq{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Outfit';
+    flex-direction: column;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    height: 50%;
+}
+.question{
+    width:80%;
+    height: 15%;
+    background-color: #F6510D;
+    border: solid black 3px;
+    border-radius: 12px;
+    overflow-y: hidden;
+    display: flex;
+    flex-direction: column;
+    gap:10px ;
+    transition: 0.1s ease;
+
+}
+.question h1 {
+    display: inline-block;
+    padding-top:10px;
+    padding-left: 20px;
+}
+.question button{
+    margin-right: 10px;
+    background-color: transparent;
+    border:solid black  3px;
+    height:40px;
+    border-radius: 50px;
+    width:40px ;
+    align-self: center;
+    cursor: pointer;
+
+}
+.inside{
+    display: flex;
+    justify-content: space-between;
+}
+
+.title{
+    color:white ;
+    font-size: 3rem;
+    height: 10%;
+    
+}
+.up{
+    width:3.5%;
+    height: 7%;
+    border-radius: 50%;
+    background-color: #F6510D;
+    border: none;
+    cursor: pointer;
+    font-weight: bolder;
+    align-self: end;
+    margin-right: 10rem;
+
+}
+.upp{
+    height: 10%;
+}
+
+@media (max-width: 1000px) {
+    .faq {
+        padding: 20px;
+        min-height: auto;
+    }
+
+    .title {
+        font-size: 2.5rem;
+        text-align: center;
+        height: auto;
+        padding: 15px;
+    }
+
+    .container {
+        width: 95%;
+        gap: 15px;
+    }
+
+    .question {
+        width: 100%;
+        height: auto;
+        min-height: 70px;
+    }
+
+    .question h1 {
+        font-size: 1.2rem;
+        padding: 10px;
+    }
+
+    .question button {
+        height: 35px;
+        width: 35px;
+        margin-right: 15px;
+    }
+
+    .up {
+        width: 20px;
+        height: 20px;
+        margin-right: 2rem;
+        font-size: 1.2rem;
+    }
+}
+
+/* Additional adjustments for phones (below 768px) */
+@media (max-width: 768px) {
+    .faq {
+        padding: 15px;
+    }
+
+    .title {
+        font-size: 2rem;
+        padding: 10px;
+    }
+
+    .container {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .question {
+        min-height: 60px;
+    }
+
+    .question h1 {
+        font-size: 1rem;
+        padding: 8px;
+    }
+
+    .question button {
+        height: 30px;
+        width: 30px;
+        margin-right: 10px;
+    }
+
+    .up {
+        width: 7%;
+        height: 7%;
+        margin-right: 1rem;
+        font-size: 1rem;
+    }
+}

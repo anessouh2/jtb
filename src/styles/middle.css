@@ -1,0 +1,82 @@
+.middle{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 70%;
+    font-family: 'Outfit';
+    height: 30%;
+}
+.middle h3 {
+    color: white;
+    font-family: 'Outfit';
+    height: 30%;
+    width: 80%;
+    text-align: center;
+    padding-bottom: 1rem;
+
+}
+.btns{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    
+   
+}
+.btns button{
+    background-color: rgb(255, 209, 102 ,0.6);
+    height: 50%;
+    width: 30%;
+    border-radius: 34.52px;
+    font-weight: bold;
+    font-size: large;
+    border: none;
+    cursor: pointer;
+}
+
+@media (max-width: 1000px) {
+    .middle {
+        width: 90%;
+        padding: 10px;
+    }
+
+    .middle h3 {
+        font-size: 1.1rem;
+        width: 80%;
+        padding: 10px;
+        margin-bottom: 20px;
+    }
+
+    .btns {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+        
+    }
+
+    .btns button {
+        width: 80%;
+        height: 50px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .middle {
+        width: 95%;
+        padding: 5px;
+    }
+
+    .middle h3 {
+        font-size: 0.9rem;
+        width: 80%;
+        padding: 8px;
+        margin-bottom: 20px;
+    }
+
+    .btns button {
+        width: 90%;
+        height: 45px;
+        font-size: 0.9rem;
+    }
+}

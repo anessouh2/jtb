@@ -1,0 +1,62 @@
+.teaser{
+    height: 100vh;
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Outfit';
+    flex-direction: column;
+}
+.teaser h1 {
+    height: 10%;
+    color:white ;
+    size: 3rem;
+
+}
+.video{
+    width: 50%;
+    background-image: url(teaser.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 1000px) {
+    .teaser {
+        padding: 20px;
+        min-height: auto;
+    }
+
+    .teaser h1 {
+        font-size: 2.5rem;
+        text-align: center;
+        height: auto;
+        padding: 15px;
+    }
+
+    .video {
+        width: 80%;
+        height: 40%;
+        margin: 20px 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .teaser {
+        padding: 15px;
+    }
+
+    .teaser h1 {
+        font-size: 2rem;
+        padding: 10px;
+    }
+
+    .video {
+        width: 95%;
+        height: 35%;
+        margin: 15px 0;
+    }
+}

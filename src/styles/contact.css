@@ -1,0 +1,72 @@
+.contact-us{
+    height: 20vh;
+    background-color: #F6510D;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap :30px ;
+}
+.contact-us h1 {
+    color:white;
+    size: 3rem;
+    height: 40%;
+    padding-top: 20px;
+}
+.icon{
+    color: white;
+    font-size: 2rem;
+    margin: 0 1rem;
+    cursor: pointer;
+    
+}
+.reseaux{
+    height:20% ;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 1000px) {
+    .contact-us {
+        padding: 20px;
+        min-height: auto;
+        gap: 20px;
+    }
+
+    .contact-us h1 {
+        font-size: 2.5rem;
+        text-align: center;
+        height: auto;
+        padding: 15px;
+    }
+
+    .icon {
+        font-size: 1.8rem;
+        margin: 0 0.8rem;
+    }
+
+    .reseaux {
+        height: auto;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-us {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .contact-us h1 {
+        font-size: 2rem;
+        padding: 10px;
+    }
+
+    .icon {
+        font-size: 1.5rem;
+        margin: 0 0.5rem;
+    }
+
+    .reseaux {
+        margin-bottom: 10px;
+    }
+}
