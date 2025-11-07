@@ -10,9 +10,15 @@ export default function Contact() {
     <section className="contact-us" id='contacts'>
       <h1>Contactez Nous</h1>
       <div className="reseaux">
-        <FontAwesomeIcon icon={faLinkedin} className="icon" size="20x" />
-        <FontAwesomeIcon icon={faInstagram} className="icon" />
-        <FontAwesomeIcon icon={faTiktok} className="icon" />
+        <a href="https://www.linkedin.com/company/etic-club/posts/?feedView=all" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <FontAwesomeIcon icon={faLinkedin} className="icon" size="20x" />
+        </a>
+        <a href="https://www.instagram.com/etic_club/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <FontAwesomeIcon icon={faInstagram} className="icon" />
+        </a>
+        <a href="https://www.tiktok.com/@etic.club?lang=fr" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+          <FontAwesomeIcon icon={faTiktok} className="icon" />
+        </a>
       </div>
     </section>
   );

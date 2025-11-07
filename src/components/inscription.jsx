@@ -13,7 +13,7 @@ export default function Inscription() {
       <h1 className="ins">Inscription</h1>
       <Forme />
       
-        <button className="up" onClick={() => scrollToSection("accueil")}>
+        <button className="upp" onClick={() => scrollToSection("accueil")}>
           &#x2B9D;
         </button>
     

@@ -5,12 +5,29 @@
     align-items: center;
     font-family: 'Outfit';
     flex-direction: column;
+    opacity: 0;
+    animation: sectionFadeIn 1s ease-out forwards;
+}
+@keyframes sectionFadeIn {
+    to {
+        opacity: 1;
+    }
 }
 .teaser h1 {
     height: 10%;
     color:white ;
     size: 3rem;
-
+    animation: titleSlideIn 0.8s ease-out 0.2s both;
+}
+@keyframes titleSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 .video{
     width: 50%;
@@ -22,6 +39,39 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    border-radius: 12px;
+    overflow: hidden;
+    animation: videoFadeIn 1s ease-out 0.4s both;
+    transition: all 0.3s ease;
+}
+@keyframes videoFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+.video:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+.teaser .pause {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.teaser .pause:hover {
+    transform: scale(1.15);
+    box-shadow: 0 10px 25px rgba(255, 209, 102, 0.5);
+}
+.teaser .up {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.teaser .up:hover {
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 8px 20px rgba(246, 81, 13, 0.5);
+    background-color: #ff6b2d;
 }
 
 @media (max-width: 1000px) {
